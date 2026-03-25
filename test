@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+</style>
+</head>
+<body>
+
+<header>
+<h1>TRAI Approved Bulk SMS & WhatsApp API Provider</h1>
+<p>Direct Operator Connectivity | Best Pricing in India</p>
+<a href="#contact" class="btn">Get Demo</a>
+</header>
+
+<section>
+<h2>About Smartping AI</h2>
+<p>Smartping AI Pvt Ltd provides enterprise communication solutions including Bulk SMS, WhatsApp API, Email and Voice services. We support BFSI, Automobile and NBFC sectors.</p>
+</section>
+
+<section>
+<h2>Our Services</h2>
+<ul>
+<li>Bulk SMS Services</li>
+<li>OTP SMS</li>
+<li>WhatsApp Business API</li>
+<li>Voice Calls</li>
+<li>Email Marketing</li>
+</ul>
+</section>
+
+<section>
+<h2>DLT Registration Support</h2>
+<p>We provide complete support for TRAI DLT registration including Header, Template and Consent setup.</p>
+</section>
+
+<section>
+<h2>Industries We Serve</h2>
+<ul>
+<li>Banks & NBFC</li>
+<li>Automobile</li>
+<li>Education</li>
+<li>E-commerce</li>
+</ul>
+</section>
+
+<section>
+<h2>Our Clients</h2>
+<p>City Union Bank, Equitas Bank, Tamilnad Mercantile Bank, Yes Bank, Karur Vysya Bank, Axis Bank (via vendor), Cholamandalam Group, Sundaram Finance, Royal Sundaram Insurance</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Name" required><br><br>
+<input type="text" placeholder="Mobile" required><br><br>
+<input type="text" placeholder="Company"><br><br>
+<textarea placeholder="Requirement"></textarea><br><br>
+<button class="btn">Submit</button>
+</form>
+</section>
+
+<div class="footer">
+<p>© 2026 Smartping AI Pvt Ltd</p>
+</div>
+
+</body>
+</html>
